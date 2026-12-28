@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RbxScan beta: check a PC for Roblox cheats</title>
+<meta name="description" content="A free Windows app that checks a PC for Roblox cheats, with the player's permission. Not made by or connected to Roblox.">
+<link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:dark;--bg:#14171c;--panel:#1d2127;--line:#333a44;--ink:#eceff3;--muted:#a3adba;--blue:#2f6fe4;--link:#8db4ff;--green:#4cc38a;--amber:#e8ae45;--red:#f26d68}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif}
+.wrap{max-width:1120px;margin:auto;padding-inline:24px}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #fff;outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.2rem,5.4vw,3.7rem);font-weight:650;letter-spacing:-.022em;max-width:22ch}
+h2{font-size:clamp(1.6rem,3vw,2.1rem);font-weight:650;letter-spacing:-.01em}
+h3{font-size:1.1rem;font-weight:650}
+p{margin:0;max-width:64ch}
+.muted{color:var(--muted)}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px 28px;flex-wrap:wrap;padding-block:22px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:650;font-size:1.15rem}
+.brand img{width:34px;height:34px;display:block}
+nav{display:flex;flex-wrap:wrap;gap:6px 24px}
+nav a{color:var(--muted);text-decoration:none;padding-block:4px}
+nav a:hover{color:var(--ink)}
+.hero{padding-block:clamp(36px,7vw,84px) 0}
+.hero p{font-size:1.2rem;margin-top:20px;max-width:54ch;color:var(--muted)}
+.get{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:32px}
+.button{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:650;padding:15px 26px;border-radius:9px}
+.button:hover{background:#2560cc}
+.shot{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+figure{margin:clamp(36px,6vw,64px) 0 0}
+figcaption{color:var(--muted);font-size:.95rem;margin-top:12px}
+section{padding-block:clamp(56px,8vw,96px) 0}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px 64px;align-items:start}
+ol.steps{margin:0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;padding-block:18px;border-top:1px solid var(--line)}
+.steps li::before{content:counter(s);color:var(--link);font-weight:650;font-size:1.1rem}
+.steps p{color:var(--muted);margin-top:4px}
+dl{margin:0}
+dl>div{display:grid;grid-template-columns:minmax(0,190px) 1fr;gap:4px 28px;padding-block:18px;border-top:1px solid var(--line)}
+dt{font-weight:650}dd{margin:0;color:var(--muted)}
+.red{color:var(--red)}.amber{color:var(--amber)}.green{color:var(--green)}
+.privacy{background:var(--panel);border-radius:16px;padding:clamp(24px,5vw,52px);margin-top:clamp(56px,8vw,96px)}
+.privacy .split{align-items:center}
+.privacy ul{margin:20px 0 0;padding-left:20px}.privacy li{margin-block:8px}
+.limits{display:grid;gap:18px;margin:0;padding-left:20px;max-width:66ch}
+.hash{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:16px}
+code{font:14px/1.5 "Cascadia Mono",Consolas,monospace;overflow-wrap:anywhere;background:var(--panel);border-radius:7px;padding:10px 14px;min-width:0}
+button{font:inherit;color:var(--ink);background:none;border:1px solid var(--line);border-radius:8px;padding:8px 16px;cursor:pointer}
+button:hover{background:var(--panel)}
+footer{margin-top:clamp(64px,9vw,110px);border-top:1px solid var(--line);padding-block:28px 48px;color:var(--muted)}
+@media(max-width:800px){.split{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){nav{gap:4px 16px;font-size:.95rem}dl>div{grid-template-columns:1fr}.button{width:100%;text-align:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand"><img src="icon.png" alt="" width="34" height="34">RbxScan</div>
+  <nav aria-label="Page"><a href="#how">How it works</a><a href="#results">Results</a><a href="#privacy">Privacy</a><a href="#beta">Beta</a></nav>
+</header>
+<main>
+  <div class="hero">
+    <h1>Check a PC for Roblox cheats, with the player's permission</h1>
+    <p>RbxScan is a free Windows app for game staff and players. It looks for known cheats and shows what it found, so a person can decide.</p>
+    <div class="get">
+      <a class="button" href="RbxScan-0.9.0-beta.zip" download>Download the beta for Windows</a>
+      <span class="muted">Version 0.9.0, 66 MB zip. For 64-bit Windows 10 and 11.</span>
+    </div>
+    <figure>
+      <img class="shot" src="result.png" width="964" height="681" alt="RbxScan result window. It says Cheat evidence found and lists JJSploit, with when it was opened and that it is connected to Roblox.">
+      <figcaption>A result with example data. Each cheat is shown once, with everything known about it.</figcaption>
+    </figure>
+  </div>
+
+  <section id="how" class="split">
+    <div><h2>How it works</h2><p class="muted" style="margin-top:14px">There is nothing to install. A scan usually takes a few seconds, but the first one on a PC can take a minute.</p></div>
+    <ol class="steps">
+      <li><div><h3>Join a Roblox game</h3><p>Leave it open, so RbxScan can check for connected programs, loaded files and overlays.</p></div></li>
+      <li><div><h3>Unzip and open RbxScan</h3><p>Windows may show "Windows protected your PC", because the beta is not signed yet. Only run a copy from someone you trust.</p></div></li>
+      <li><div><h3>Read, then agree or say no</h3><p>The app lists what it looks at before anything starts. The player can stop the scan at any time.</p></div></li>
+      <li><div><h3>Share the result</h3><p>The report stays on the PC. The player chooses who sees it.</p></div></li>
+    </ol>
+  </section>
+
+  <section id="results" class="split">
+    <div><h2>What the results mean</h2><p class="muted" style="margin-top:14px">Never ban someone from the result alone. Read the evidence and ask the player about it.</p></div>
+    <dl>
+      <div><dt class="red">Evidence found</dt><dd>A known cheat file, or the same cheat name in two separate places.</dd></div>
+      <div><dt class="amber">Suspicious</dt><dd>Something matched, but it is not enough to call it cheating.</dd></div>
+      <div><dt class="green">Nothing found</dt><dd>No known cheat was seen. This does not prove that the PC is clean.</dd></div>
+      <div><dt>Notes</dt><dd>Things like auto clickers and developer tools. They never count as cheating.</dd></div>
+    </dl>
+  </section>
+
+  <section id="checks" class="split">
+    <h2>What it checks</h2>
+    <dl>
+      <div><dt>Roblox</dt><dd>Programs connected to the game, unknown files loaded into it, windows drawn over it, and its own files.</dd></div>
+      <div><dt>Files</dt><dd>Known cheat names, renamed programs, cheat scripts, and cheats inside zip, rar and 7z files.</dd></div>
+      <div><dt>History</dt><dd>Programs that were opened, deleted, renamed, crashed or stopped by Microsoft Defender.</dd></div>
+      <div><dt>Windows</dt><dd>Startup programs, scheduled tasks, drivers, and settings that hide history.</dd></div>
+    </dl>
+  </section>
+
+  <div class="privacy" id="privacy">
+    <div class="split">
+      <div>
+        <h2>The player stays in control</h2>
+        <ul>
+          <li>Nothing is sent over the internet.</li>
+          <li>It does not collect passwords, cookies, messages, photos or browser history.</li>
+          <li>It does not change or delete files.</li>
+          <li>It does not read or change Roblox's memory.</li>
+        </ul>
+        <p class="muted" style="margin-top:20px">The report can contain names of programs, files and folders. It is saved in Documents, and the player can delete it.</p>
+      </div>
+      <img class="shot" src="start.png" width="964" height="681" loading="lazy" alt="RbxScan start window. It lists what it looks at and what it never does, with the buttons I agree, scan and No, close.">
+    </div>
+  </div>
+
+  <section id="beta" class="split">
+    <h2>This is a beta</h2>
+    <ul class="limits">
+      <li>The checks inside Roblox were tested with a stand-in game, not yet with Roblox itself. Roblox's own protection may block some of them.</li>
+      <li>It was tested with harmless fake cheats. New, renamed or well-hidden cheats can be missed.</li>
+      <li>It has only been tested on Windows 11 so far.</li>
+      <li>A saved report can be edited, so staff should watch the scan on a screen share.</li>
+    </ul>
+  </section>
+
+  <section id="verify">
+    <h2>Check your download</h2>
+    <p class="muted" style="margin-top:14px">This SHA-256 code should match your zip file, ignoring capital letters. If the codes differ, do not open the file.</p>
+    <div class="hash"><code id="sum">b38e250c3fc44fee75cce6dc92f1dba17e45346c5e0fa0e9aebcf9393f0ae6f3</code><button type="button" id="copy">Copy code</button></div>
+    <p class="muted" style="margin-top:22px">To see the code of your own file, open PowerShell in your Downloads folder and run:</p>
+    <div class="hash"><code>Get-FileHash RbxScan-0.9.0-beta.zip</code></div>
+  </section>
+</main>
+<footer>RbxScan is an independent tool. It is not made by, approved by or connected to Roblox.</footer>
+</div>
+<script>
+const b = document.getElementById("copy"), sum = document.getElementById("sum");
+b.addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText(sum.textContent); b.textContent = "Copied"; }
+  catch { getSelection().selectAllChildren(sum); b.textContent = "Press Ctrl+C"; }
+  setTimeout(() => b.textContent = "Copy code", 2000);
+});
+</script>
+</body>
+</html>
