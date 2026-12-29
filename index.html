@@ -76,11 +76,11 @@ footer{margin-top:clamp(64px,9vw,110px);border-top:1px solid var(--line);padding
     <h1>Check a PC for Roblox cheats, with the player's permission</h1>
     <p>RbxScan is a free Windows app for game staff and players. It looks for known cheats and shows what it found, so a person can decide.</p>
     <div class="get">
-      <a class="button" href="RbxScan-0.9.0-beta.zip" download>Download the beta for Windows</a>
-      <span class="muted">Version 0.9.0, 66 MB zip. For 64-bit Windows 10 and 11.</span>
+      <a class="button" href="RbxScan-0.9.1-beta.zip" download>Download the beta for Windows</a>
+      <span class="muted">Version 0.9.1, 59 MB zip. For 64-bit Windows 10 and 11.</span>
     </div>
     <figure>
-      <img class="shot" src="result.png" width="964" height="681" alt="RbxScan result window. It says Cheat evidence found and lists JJSploit, with when it was opened and that it is connected to Roblox.">
+      <img class="shot" src="result.png" width="984" height="751" alt="RbxScan result window. It says Cheat evidence found and lists JJSploit, with when it was opened and that it is connected to Roblox. A report code is shown at the top.">
       <figcaption>A result with example data. Each cheat is shown once, with everything known about it.</figcaption>
     </figure>
   </div>
@@ -89,9 +89,9 @@ footer{margin-top:clamp(64px,9vw,110px);border-top:1px solid var(--line);padding
     <div><h2>How it works</h2><p class="muted" style="margin-top:14px">There is nothing to install. A scan usually takes a few seconds, but the first one on a PC can take a minute.</p></div>
     <ol class="steps">
       <li><div><h3>Join a Roblox game</h3><p>Leave it open, so RbxScan can check for connected programs, loaded files and overlays.</p></div></li>
-      <li><div><h3>Unzip and open RbxScan</h3><p>Windows may show "Windows protected your PC", because the beta is not signed yet. Only run a copy from someone you trust.</p></div></li>
-      <li><div><h3>Read, then agree or say no</h3><p>The app lists what it looks at before anything starts. The player can stop the scan at any time.</p></div></li>
-      <li><div><h3>Share the result</h3><p>The report stays on the PC. The player chooses who sees it.</p></div></li>
+      <li><div><h3>Unzip and open RbxScan</h3><p>Put it in its own empty folder. Windows may show "Windows protected your PC", because the beta is not signed yet. Only run a copy from someone you trust.</p></div></li>
+      <li><div><h3>Read, then agree or say no</h3><p>The app lists what it looks at before anything starts. The player can stop the scan at any time. Staff can give the player a word to type first, to show that the report is new.</p></div></li>
+      <li><div><h3>Share the result</h3><p>The report stays on the PC. The player chooses who sees it. Staff can check its report code to see if the file was changed.</p></div></li>
     </ol>
   </section>
 
@@ -127,7 +127,7 @@ footer{margin-top:clamp(64px,9vw,110px);border-top:1px solid var(--line);padding
         </ul>
         <p class="muted" style="margin-top:20px">The report can contain names of programs, files and folders. It is saved in Documents, and the player can delete it.</p>
       </div>
-      <img class="shot" src="start.png" width="964" height="681" loading="lazy" alt="RbxScan start window. It lists what it looks at and what it never does, with the buttons I agree, scan and No, close.">
+      <img class="shot" src="start.png" width="984" height="751" loading="lazy" alt="RbxScan start window. It lists what it looks at and what it never does, with the buttons I agree, scan and No, close.">
     </div>
   </div>
 
@@ -137,7 +137,7 @@ footer{margin-top:clamp(64px,9vw,110px);border-top:1px solid var(--line);padding
       <li>The checks inside Roblox were tested with a stand-in game, not yet with Roblox itself. Roblox's own protection may block some of them.</li>
       <li>It was tested with harmless fake cheats. New, renamed or well-hidden cheats can be missed.</li>
       <li>It has only been tested on Windows 11 so far.</li>
-      <li>A saved report can be edited, so staff should watch the scan on a screen share.</li>
+      <li>A report code shows if a report was changed, but not if someone used a fake copy of RbxScan. Staff should watch the download and the scan on a screen share.</li>
       <li>Found a false alarm or a problem? <a href="https://github.com/hejmedig1235432/rbxscan/issues">Report it on GitHub</a>. Reports there are public, so remove private file names first.</li>
     </ul>
   </section>
@@ -145,9 +145,9 @@ footer{margin-top:clamp(64px,9vw,110px);border-top:1px solid var(--line);padding
   <section id="verify">
     <h2>Check your download</h2>
     <p class="muted" style="margin-top:14px">This SHA-256 code should match your zip file, ignoring capital letters. If the codes differ, do not open the file.</p>
-    <div class="hash"><code id="sum">b38e250c3fc44fee75cce6dc92f1dba17e45346c5e0fa0e9aebcf9393f0ae6f3</code><button type="button" id="copy">Copy code</button></div>
+    <div class="hash"><code id="sum">7f884a923e64b16014b6656b323af77c7458fe28236d5227a62a56ff0467fd6c</code><button type="button" id="copy">Copy code</button></div>
     <p class="muted" style="margin-top:22px">To see the code of your own file, open PowerShell in your Downloads folder and run:</p>
-    <div class="hash"><code>Get-FileHash RbxScan-0.9.0-beta.zip</code></div>
+    <div class="hash"><code>Get-FileHash RbxScan-0.9.1-beta.zip</code></div>
   </section>
 </main>
 <footer>RbxScan is an independent tool. It is not made by, approved by or connected to Roblox.</footer>

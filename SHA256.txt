@@ -1,1 +1,1 @@
-b38e250c3fc44fee75cce6dc92f1dba17e45346c5e0fa0e9aebcf9393f0ae6f3  RbxScan-0.9.0-beta.zip
+7f884a923e64b16014b6656b323af77c7458fe28236d5227a62a56ff0467fd6c  RbxScan-0.9.1-beta.zip

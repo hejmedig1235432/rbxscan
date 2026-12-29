@@ -8,6 +8,7 @@ A free Windows app that checks a PC for Roblox cheats, **with the player's permi
 
 - Looks for known cheats, renamed programs, cheat scripts, and overlays on top of Roblox
 - Shows each cheat once, with the evidence behind it
+- Gives each report a code, so staff can check if the file was changed
 - Sends nothing over the internet
 - Needs no installation
 
